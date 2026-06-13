@@ -1,0 +1,6 @@
+{
+  "name": "Beauty World Salon Dumka",
+  "description": "Premium, pocket-friendly beauty services in Dumka since 2015. Book facials, hair styling, classic grooming, and event makeup with our polite staff.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
